@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portafolio Desarrollador - 3D Experience</title>
+    <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+
+    <!-- Fondo 3D fijo -->
+    <canvas id="webgl-canvas"></canvas>
+
+    <!-- Contenedor que maneja todo el scroll -->
+    <div class="scroll-container">
+        
+        <!-- Hero Section -->
+        <section class="hero ui-section">
+            <div class="glass-panel">
+                <h1>John Doe</h1>
+                <div class="role">Creative Fullstack Developer</div>
+                <p class="description">
+                    Especializado en construir entornos web modernos y aplicaciones interactivas de alto rendimiento. Transformando ideas complejas en experiencias de usuario excepcionales.
+                </p>
+                <div class="btn-group">
+                    <a href="#projects-start" class="btn btn-primary">Descubrir Trabajos</a>
+                    <a href="#" class="btn btn-secondary">GitHub</a>
+                </div>
+            </div>
+            
+            <div class="interaction-hint">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 18c-4.41 0-8-3.59-8-8s3.59-8 8-8 8 3.59 8 8-3.59 8-8 8zm4.59-12.42L10 14.17l-2.59-2.58L6 13l4 4 8-8z"/></svg>
+                <span>Scrollea hacia abajo o mueve el mouse</span>
+            </div>
+        </section>
+
+        <!-- Título Divisor -->
+        <section id="projects-start" class="title-section ui-section">
+            <h2 class="section-title">Obras Maestras Digitales</h2>
+        </section>
+
+        <!-- Proyecto 1 (Alineado Izquierda) -->
+        <section class="project-section ui-section align-left">
+            <div class="project-card large">
+                <div class="project-content">
+                    <div class="tags">
+                        <span>React</span><span>Three.js</span><span>Node.js</span>
+                    </div>
+                    <h2>Plataforma E-Commerce Espacial</h2>
+                    <p>Tienda virtual impulsada por IA con catálogos 3D interactivos y una arquitectura serverless que escala a millones de usuarios. Integración de pagos descentralizados basada en Blockchain.</p>
+                </div>
+                <div class="project-visual" style="background: linear-gradient(135deg, #00f3ff 0%, rgb(0, 0, 50) 100%);">
+                    <div class="visual-deco deco-1"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Proyecto 2 (Alineado Derecha) -->
+        <section class="project-section ui-section align-right">
+            <div class="project-card large">
+                <div class="project-visual" style="background: linear-gradient(-135deg, #ff00ff 0%, rgb(30, 0, 30) 100%);">
+                     <div class="visual-deco deco-2"></div>
+                </div>
+                <div class="project-content">
+                    <div class="tags">
+                        <span>Vue.js</span><span>GraphQL</span><span>WebSockets</span>
+                    </div>
+                    <h2>Dashboard Analítico Cuántico</h2>
+                    <p>Interfaz de procesamiento de datos en tiempo real. Construido para visualizar modelos estadísticos financieros usando WebGL y D3.js con una latencia de apenas milisegundos.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Proyecto 3 (Alineado Centro / Full Width) -->
+        <section class="project-section ui-section align-center">
+            <div class="project-card extra-large">
+                <div class="project-content">
+                    <div class="tags">
+                        <span>Next.js</span><span>WebAssembly</span><span>Rust</span>
+                    </div>
+                    <h2>Motor Gráfico para Navegador</h2>
+                    <p>Aplicación web nativa compilada a WebAssembly capaz de renderizar simulaciones físicas sin utilizar software externo. Empuja los límites del navegador.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <section class="footer ui-section">
+            <div class="glass-panel text-center">
+                <h2>¿Listo para el futuro?</h2>
+                <a href="#" class="btn btn-primary">Contáctame</a>
+            </div>
+        </section>
+
+    </div>
+
+    <!-- Import Map para cargar Three.js como ES Module -->
+    <script type="importmap">
+        {
+            "imports": {
+                "three": "https://unpkg.com/three@0.160.0/build/three.module.js",
+                "three/addons/": "https://unpkg.com/three@0.160.0/examples/jsm/"
+            }
+        }
+    </script>
+    <script type="module" src="./main.js"></script>
+
+</body>
+</html>
